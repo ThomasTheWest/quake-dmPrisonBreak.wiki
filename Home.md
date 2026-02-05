@@ -1,6 +1,6 @@
 Here you can view information about the design process for Prison Break. Use the menu on the right for navigation.
 
-[Link to my website.](https://thomasthewest.neocities.org/ld_dmprisonbreak)
+[Link to my website.](https://thomasthewest.neocities.org/portfolio/leveldesign/dmprisonbreak)
 
 This video goes over the basics of my design process, including notes on the level design and aesthetics: 
 
